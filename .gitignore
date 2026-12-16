@@ -1,0 +1,47 @@
+# Node
+node_modules/
+dist/
+
+# Java / Maven
+target/
+*.class
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+
+# Personal uploaded resumes
+career-platform/Uploads/
+
+# Application secrets
+career-platform/src/main/resources/application.properties
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies and build files
+node_modules/
+**/node_modules/
+**/target/
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
